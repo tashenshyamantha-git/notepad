@@ -77,7 +77,7 @@ public class Main {
         pasteItem.addActionListener(e -> textArea.paste());
 
         aboutItem.addActionListener(e -> JOptionPane.showMessageDialog(frame,
-                "My Notepad\nDeveloped by: Your Name - Your ID",
+                "My Notepad\nDeveloped by: Tashen-s16742",
                 "About", JOptionPane.INFORMATION_MESSAGE));
 
         frame.setVisible(true);
